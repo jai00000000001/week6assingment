@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\models\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\models\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\controllers\\deptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\controllers\\deptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Migrations\\20250827101711_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DeptApi\\Migrations\\20250827101711_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|c:\\users\\aneesh aashifa\\cgi\\week6codingassignment\\deptapi\\deptapi\\deptapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D4DCDCA-B5A1-4487-8A20-482699887FD9}|DeptApi\\DeptApi.csproj|solutionrelative:deptapi\\deptapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250827101711_initial.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Migrations\\20250827101711_initial.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Migrations\\20250827101711_initial.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Migrations\\20250827101711_initial.cs",
+              "RelativeToolTip": "DeptApi\\Migrations\\20250827101711_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T10:17:11.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Program.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Program.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Program.cs",
+              "RelativeToolTip": "DeptApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:53:14.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\appsettings.json",
+              "RelativeDocumentMoniker": "DeptApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\appsettings.json",
+              "RelativeToolTip": "DeptApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T09:52:29.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "DeptApi\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:51:02.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dept.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Models\\Dept.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Models\\Dept.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Models\\Dept.cs",
+              "RelativeToolTip": "DeptApi\\Models\\Dept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:49:45.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "DeptApi\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:49:03.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeptController.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Controllers\\DeptController.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Controllers\\DeptController.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Controllers\\DeptController.cs",
+              "RelativeToolTip": "DeptApi\\Controllers\\DeptController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:48:40.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "DeptApi\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Models\\Manager.cs",
+              "RelativeToolTip": "DeptApi\\Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:50:04.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DeptApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DeptApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T09:55:17.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeptApi",
+              "DocumentMoniker": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\DeptApi.csproj",
+              "RelativeDocumentMoniker": "DeptApi\\DeptApi.csproj",
+              "ToolTip": "C:\\Users\\ANEESH AASHIFA\\cgi\\Week6CodingAssignment\\DeptApi\\DeptApi\\DeptApi.csproj",
+              "RelativeToolTip": "DeptApi\\DeptApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-27T09:51:11.143Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
